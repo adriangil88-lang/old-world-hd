@@ -8,5 +8,6 @@ Mallas (.obj) y texturas (.jpg/.png) del mod de Tabletop Simulator que usa el ju
 - originales/terreno: mallas y texturas de los terrenos del juego (45).
 - originales/escenografia: paquetes Unity (.unity3d) de la escenografía referenciados por el mod (360).
 - originales/cartas: hojas de cartas (FaceURL de los mazos) del mod (323).
-No incluido por no venir en los .7z entregados: unas 294 mallas/texturas de miniaturas, 292 paquetes de escenografía y 4 hojas de cartas.
-Extractor: tools/un7z.py del repositorio old-world.
+Los que no venían en los .7z se descargaron del CDN de Steam con las URL de los JSON del mod (MANIFIESTO.json los marca con «origen»).
+Siguen sin existir 13 ficheros (6 de miniaturas y 7 de escenografía): devuelven 404 en el CDN (retirados). Lista con URL en FALTANTES.tsv.
+Extractor de .7z: tools/un7z.py del repositorio old-world.
